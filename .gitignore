@@ -1,0 +1,19 @@
+# Flutter
+.build/
+.dart_tool/
+.packages
+.pub/
+pubspec.lock
+
+# Android
+/android/app/build/
+
+# iOS
+/ios/Pods/
+
+# IDE
+.vscode/
+.idea/
+
+# API keys
+.env
