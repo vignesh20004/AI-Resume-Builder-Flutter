@@ -1,19 +1,39 @@
-# Flutter
-.build/
+# Flutter / Dart
 .dart_tool/
 .packages
 .pub/
-pubspec.lock
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
 
-# Android
-/android/app/build/
-
-# iOS
-/ios/Pods/
+# Generated files
+*.log
+*.tmp
+*.temp
 
 # IDE
 .vscode/
 .idea/
+*.iml
 
-# API keys
+# OS files
+.DS_Store
+Thumbs.db
+
+# Android / iOS generated
+android/.gradle/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Environment / secrets
 .env
+.env.*
+*.env
+
+# Optional local config
+lib/config/local_keys.dart
